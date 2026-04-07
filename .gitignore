@@ -1,0 +1,10 @@
+.env
+logs/
+__pycache__/
+*.log
+.DS_Store
+models/
+.venv/
+test_agent.py
+test_result_draft_2.md
+test_result_draft.md
